@@ -12,6 +12,11 @@
 </p>
 
 <p align="center">
+  <a href="https://huggingface.co/spaces/hulehule/DuoLM-Demo"><img src="https://img.shields.io/badge/Spaces-Games%20Demo-0F766E?style=flat&amp;logo=huggingface&amp;logoColor=FFD21E" alt="Try the DuoLM Games demo on Hugging Face Spaces"></a>
+  <a href="https://huggingface.co/spaces/hulehule/DuoLM-Books-Demo"><img src="https://img.shields.io/badge/Spaces-Books%20Demo-0F766E?style=flat&amp;logo=huggingface&amp;logoColor=FFD21E" alt="Try the DuoLM Books demo on Hugging Face Spaces"></a>
+</p>
+
+<p align="center">
   <a href="docs/data.md">Data</a> ·
   <a href="docs/training.md">Training &amp; Evaluation</a> ·
   <a href="docs/serving.md">Efficient Serving</a> ·
@@ -21,8 +26,10 @@
 
 ## 🔥 Update
 
-- [2026.10.21] DuoLM model weights are released on Hugging Face: [Books](https://huggingface.co/hulehule/DuoLM-Books) and [Video Games](https://huggingface.co/hulehule/DuoLM-Video-Games)!
-- [2026.10.21] DuoLM code is released! See [Getting started](#getting-started) for training, evaluation, and efficient serving.
+- **[New]** Rate a few [games](https://huggingface.co/spaces/hulehule/DuoLM-Demo) or [books](https://huggingface.co/spaces/hulehule/DuoLM-Books-Demo) in our interactive demos and see what DuoLM recommends next.
+- **[2026.10.25]** Read our blog post [*DuoLM: If Every User Is Different, What Can a Recommender Share?*](https://huggingface.co/blog/hulehule/duolm-personalization-and-reuse).
+- **[2026.10.21]** We released pretrained checkpoints for [Books](https://huggingface.co/hulehule/DuoLM-Books) and [Video Games](https://huggingface.co/hulehule/DuoLM-Video-Games).
+- **[2026.10.21]** We released the [code for training, evaluation, and efficient serving](#getting-started).
 
 ## Overview
 
